@@ -51,7 +51,7 @@ Soy desarrollador web enfocado en el desarrollo **Full-Stack** con **React (Java
 | Proyecto | Descripción | Stack |
 | :--- | :--- | :--- |
 | **Comgraf POS** | Sistema web de punto de venta y gestión contable para imprenta: movimientos contables, cuentas bancarias, gastos, catálogo de clientes/proveedores/productos, balance de comprobación, facturación y exportación a PDF. | `Spring Boot` `Spring Data JPA` `MySQL` `React` `Bootstrap 5` `jsPDF` |
-|[ **Api Notas** ](https://github.com/Allam9573/backend-tasks)| Tienda en línea con catálogo, carrito de compras y lista de deseos, construida con enfoque full-stack y desplegada en entorno productivo. | `React` `JavaScript` `MySQL` `REST API` |
+|[ **Api Notas** ](https://github.com/Allam9573/backend-tasks)| API REST para el CRUD de una aplicacion de tareas, donde se puede crear, listar, editar y eliminar las tareas creadas. | `React` `JavaScript` `MySQL` `REST API` |
 
 ---
 <!-- 

@@ -52,7 +52,7 @@ Soy desarrollador web enfocado en el desarrollo **Full-Stack** con **React (Java
 | :--- | :--- | :--- | :--- |
 |💸| **Comgraf POS** | Sistema web de punto de venta y gestión contable para imprenta: movimientos contables, cuentas bancarias, gastos, catálogo de clientes/proveedores/productos, balance de comprobación, facturación y exportación a PDF. | `Spring Boot` `Spring Data JPA` `MySQL` `React` `Bootstrap 5` `jsPDF` |
 |🗒️|[ **Api Notas** ](https://github.com/Allam9573/backend-tasks)| API REST para el CRUD de una aplicacion de tareas, donde se puede crear, listar, editar y eliminar las tareas creadas. | `React` `JavaScript` `MySQL` `REST API` |
-|☕|[ **API Cafeteria** ](https://github.com/Allam9573/backend-cafeteria)| API REST para el CRUD de una aplicacion de tareas, donde se puede crear, listar, editar y eliminar las tareas creadas. | `Spring Boot` `JPA` `MySQL` `REST API` `Hibernate`|
+|☕|[ **API Cafeteria** ](https://github.com/Allam9573/backend-cafeteria)| API REST para la administracion de una cafeteria, donde se pueden gestionar productos, categorias, pedidos, clientes, para poder ser consumido por una app admin en React.js y visualizada en una app de React Native | `Spring Boot` `JPA` `MySQL` `REST API` `Hibernate` `React` `React Native`|
 
 ---
 <!-- 

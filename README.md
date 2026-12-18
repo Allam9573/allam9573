@@ -48,10 +48,11 @@ Soy desarrollador web enfocado en el desarrollo **Full-Stack** con **React (Java
 
 ## 📌 Proyectos Destacados
 
-| Proyecto | Descripción | Stack |
-| :--- | :--- | :--- |
-| **Comgraf POS** | Sistema web de punto de venta y gestión contable para imprenta: movimientos contables, cuentas bancarias, gastos, catálogo de clientes/proveedores/productos, balance de comprobación, facturación y exportación a PDF. | `Spring Boot` `Spring Data JPA` `MySQL` `React` `Bootstrap 5` `jsPDF` |
-|[ **Api Notas** ](https://github.com/Allam9573/backend-tasks)| API REST para el CRUD de una aplicacion de tareas, donde se puede crear, listar, editar y eliminar las tareas creadas. | `React` `JavaScript` `MySQL` `REST API` |
+|Icon | Proyecto | Descripción | Stack |
+| :--- | :--- | :--- | :--- |
+|💸| **Comgraf POS** | Sistema web de punto de venta y gestión contable para imprenta: movimientos contables, cuentas bancarias, gastos, catálogo de clientes/proveedores/productos, balance de comprobación, facturación y exportación a PDF. | `Spring Boot` `Spring Data JPA` `MySQL` `React` `Bootstrap 5` `jsPDF` |
+|🗒️|[ **Api Notas** ](https://github.com/Allam9573/backend-tasks)| API REST para el CRUD de una aplicacion de tareas, donde se puede crear, listar, editar y eliminar las tareas creadas. | `React` `JavaScript` `MySQL` `REST API` |
+|☕|[ **API Cafeteria** ](https://github.com/Allam9573/backend-cafeteria)| API REST para el CRUD de una aplicacion de tareas, donde se puede crear, listar, editar y eliminar las tareas creadas. | `Spring Boot` `JPA` `MySQL` `REST API` `Hibernate`|
 
 ---
 <!-- 
